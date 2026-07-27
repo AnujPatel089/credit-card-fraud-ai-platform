@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -59,3 +60,16 @@ CMD [
     "run",
     "app/streamlit_app.py"
 ]
+=======
+FROM python:3.11
+
+WORKDIR /app
+
+COPY . .
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+EXPOSE 8501
+
+CMD ["streamlit", "run", "app/streamlit_app.py", "--server.address=0.0.0.0"]
+>>>>>>> 170f574c2905c65640ed47cf2a686c5143851cde

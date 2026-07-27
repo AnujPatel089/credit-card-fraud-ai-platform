@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .git
 .github
 .gitignore
@@ -33,3 +34,10 @@ requirements-lock.txt
 Thumbs.db
 
 *.log
+=======
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.git/
+*.pyc
+>>>>>>> 170f574c2905c65640ed47cf2a686c5143851cde

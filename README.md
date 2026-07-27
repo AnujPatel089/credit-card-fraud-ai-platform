@@ -1,5 +1,6 @@
 # 💳 Credit Card Fraud Detection Platform
 
+<<<<<<< HEAD
 An end-to-end machine-learning platform for credit card fraud detection, risk scoring, explainability, analytics, simulation, model integrity validation, and operational health monitoring.
 
 ## Project Overview
@@ -25,11 +26,27 @@ The application includes:
 * Streamlit user interface
 * Automated tests
 * Docker support
+=======
+## Project Overview
+
+This project is an AI-powered fraud detection and risk analytics platform that predicts whether a credit card transaction is fraudulent using machine learning.
+
+The platform includes:
+- Fraud prediction engine
+- Risk scoring system
+- Threshold optimization
+- SHAP explainability
+- Fraud analytics dashboard
+- Live transaction simulation
+- Streamlit deployment
+- Docker support
+>>>>>>> 170f574c2905c65640ed47cf2a686c5143851cde
 
 ---
 
 ## Business Problem
 
+<<<<<<< HEAD
 Financial institutions must detect suspicious transactions quickly while limiting unnecessary disruption for legitimate customers.
 
 A fraud detection system must balance two important risks:
@@ -47,11 +64,21 @@ This platform demonstrates how machine learning can support fraud analysts by:
 * Providing explainable decision support
 
 This project is a demonstration prototype and must not be used as the sole basis for approving, declining, or blocking real financial transactions.
+=======
+Financial institutions must detect fraudulent transactions quickly while minimizing false positives.
+
+This platform helps:
+- Detect suspicious transactions
+- Reduce fraud losses
+- Support fraud investigation teams
+- Improve financial security
+>>>>>>> 170f574c2905c65640ed47cf2a686c5143851cde
 
 ---
 
 ## Dataset
 
+<<<<<<< HEAD
 The project uses a custom fraud dataset containing approximately:
 
 * 10,000 transactions
@@ -686,3 +713,17 @@ https://github.com/AnujPatel089/credit-card-fraud-ai-platform
 This project is intended for educational, demonstration, and portfolio use.
 
 Add a formal `LICENSE` file before redistributing or using the project commercially.
+=======
+Custom fraud dataset with:
+- 10,000 transactions
+- Fraud indicators
+- Transaction amount
+- Device trust score
+- Foreign transaction flags
+- Velocity-based fraud signals
+
+Target variable:
+
+```python
+is_fraud
+>>>>>>> 170f574c2905c65640ed47cf2a686c5143851cde
