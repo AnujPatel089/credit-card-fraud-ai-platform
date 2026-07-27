@@ -1,0 +1,146 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "credit-card-fraud-ai-platform"
+version = "0.1.0"
+description = "A machine-learning fraud detection demonstration platform."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+authors = [
+    { name = "Anuj Patel" }
+]
+
+dependencies = [
+    "joblib",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "pydantic>=2,<3",
+    "python-dotenv",
+    "scikit-learn",
+    "shap",
+    "streamlit",
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "bandit[toml]",
+    "mypy",
+    "pandas-stubs",
+    "pip-audit",
+    "pytest",
+    "pytest-cov",
+    "ruff",
+    "types-setuptools",
+]
+
+
+[tool.setuptools.packages.find]
+include = ["fraud_platform*"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = [
+    "-ra",
+    "--strict-markers",
+    "--strict-config",
+]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+
+
+[tool.coverage.run]
+source = ["fraud_platform"]
+branch = true
+
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 80
+exclude_lines = [
+    "pragma: no cover",
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+]
+
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+extend-exclude = [
+    ".git",
+    ".venv",
+    "build",
+    "dist",
+    "notebooks",
+]
+
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "F",
+    "I",
+    "B",
+    "UP",
+]
+ignore = []
+
+
+[tool.ruff.lint.isort]
+known-first-party = [
+    "fraud_platform",
+]
+
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
+
+[tool.mypy]
+python_version = "3.12"
+files = [
+    "fraud_platform",
+    "scripts",
+]
+exclude = [
+    "^app/",
+    "^tests/",
+    "^notebooks/",
+]
+check_untyped_defs = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unreachable = true
+warn_unused_configs = true
+show_error_codes = true
+pretty = true
+
+
+[[tool.mypy.overrides]]
+module = [
+    "joblib",
+]
+ignore_missing_imports = true
+
+
+[tool.bandit]
+exclude_dirs = [
+    ".git",
+    ".venv",
+    "build",
+    "dist",
+    "notebooks",
+    "tests",
+]

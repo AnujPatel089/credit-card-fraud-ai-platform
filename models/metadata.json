@@ -1,0 +1,9 @@
+{
+  "model_version": "legacy-random-forest-v1",
+  "model_file": "fraud_model.pkl",
+  "columns_file": "model_columns.pkl",
+  "threshold_file": "best_threshold.pkl",
+  "model_sha256": "ebeb8a1ab054cbc3c494c01e4141e8dc60ece1476bea6a010fc24a3d309667fd",
+  "columns_sha256": "0332c3fe3dd87fcdbe161d1c49add4caeac15ed0e5eaff9bd74ad4dd14640502",
+  "threshold_sha256": "618cadcfcd72004cceb016389634e9ec32de879c13cc5e30c298297250622b16"
+}
